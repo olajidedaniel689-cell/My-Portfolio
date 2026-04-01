@@ -4,10 +4,11 @@ I specialize in Full-stack Development,  Cloud Engineering and Data science. I l
 
 My Tech Toolbox:
 
-Languages: [Python, Go, SQL]
+Languages: [Python, Rust, PHP, Javascript, Solidity, Java, SQL]
 
-Frameworks: [Django, FastAPI]
 
-Tools: [Docker, Kubernetes, Git]
+Frameworks: [Django, React, Vue.js, FaskAPI]
+
+Tools: [Visual Studio Code(VS Code), Pycharm,  Git]
 
 💡 When I’m not coding, I’m usually video Editing or contributing to social Development.
